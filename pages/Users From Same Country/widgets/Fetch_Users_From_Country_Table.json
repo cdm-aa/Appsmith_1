@@ -34,9 +34,10 @@
   "columnOrder": [
     "id",
     "name",
-    "email"
+    "email",
+    "country"
   ],
-  "columnUpdatedAt": 1761134423178,
+  "columnUpdatedAt": 1761135439934,
   "columnWidthMap": {},
   "customIsLoading": false,
   "customIsLoadingValue": "",
@@ -67,6 +68,9 @@
     },
     {
       "key": "primaryColumns.email.computedValue"
+    },
+    {
+      "key": "primaryColumns.country.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -93,7 +97,7 @@
   "isVisibleSearch": true,
   "key": "95uqvqra7l",
   "label": "Data",
-  "leftColumn": 28,
+  "leftColumn": 31,
   "minWidth": 450,
   "mobileBottomRow": 48,
   "mobileLeftColumn": 28,
@@ -107,6 +111,40 @@
   "parentId": "0",
   "parentRowSpace": 10,
   "primaryColumns": {
+    "country": {
+      "alias": "country",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{Fetch_Users_From_Country_Table.processedTableData.map((currentRow, currentIndex) => ( currentRow[\"country\"]))}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "country",
+      "index": 3,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "country",
+      "notation": "standard",
+      "originalId": "country",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "email": {
       "alias": "email",
       "allowCellWrapping": false,
@@ -203,7 +241,7 @@
   },
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 63,
+  "rightColumn": 64,
   "searchKey": "",
   "tableData": "{{FindUsersFromCountry.data}}",
   "textSize": "0.875rem",

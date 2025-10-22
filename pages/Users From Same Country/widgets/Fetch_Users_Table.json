@@ -35,14 +35,14 @@
     "id",
     "name",
     "email",
-    "gender"
+    "country"
   ],
-  "columnUpdatedAt": 1761130988134,
+  "columnUpdatedAt": 1761135404739,
   "columnWidthMap": {},
   "customIsLoading": false,
   "customIsLoadingValue": "",
   "defaultPageSize": 0,
-  "defaultSelectedRowIndex": 0,
+  "defaultSelectedRowIndex": "0",
   "defaultSelectedRowIndices": [
     0
   ],
@@ -61,9 +61,6 @@
       "key": "tableData"
     },
     {
-      "key": "primaryColumns.gender.computedValue"
-    },
-    {
       "key": "primaryColumns.id.computedValue"
     },
     {
@@ -71,6 +68,9 @@
     },
     {
       "key": "primaryColumns.name.computedValue"
+    },
+    {
+      "key": "primaryColumns.country.computedValue"
     }
   ],
   "dynamicPropertyPathList": [
@@ -104,13 +104,44 @@
   "mobileRightColumn": 42,
   "mobileTopRow": 9,
   "needsErrorInfo": false,
-  "onRowSelected": "{{FindCountry.run().then(() => {\n  FindUsersFromCountry.run();\n});}}",
+  "onRowSelected": "{{CountrySelection.fetchDataUsingCountries();}}",
   "originalBottomRow": 54,
   "originalTopRow": 6,
   "parentColumnSpace": 20.25,
   "parentId": "0",
   "parentRowSpace": 10,
   "primaryColumns": {
+    "country": {
+      "alias": "country",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "columnType": "text",
+      "computedValue": "{{Fetch_Users_Table.processedTableData.map((currentRow, currentIndex) => ( currentRow[\"country\"]))}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "id": "country",
+      "index": 4,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "country",
+      "notation": "standard",
+      "originalId": "country",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
     "email": {
       "alias": "email",
       "allowCellWrapping": false,
@@ -135,37 +166,6 @@
       "label": "email",
       "notation": "standard",
       "originalId": "email",
-      "sticky": "",
-      "textSize": "0.875rem",
-      "thousandSeparator": true,
-      "validation": {},
-      "verticalAlignment": "CENTER",
-      "width": 150
-    },
-    "gender": {
-      "alias": "gender",
-      "allowCellWrapping": false,
-      "allowSameOptionsInNewRow": true,
-      "columnType": "text",
-      "computedValue": "{{Fetch_Users_Table.processedTableData.map((currentRow, currentIndex) => ( currentRow[\"gender\"]))}}",
-      "currencyCode": "USD",
-      "decimals": 0,
-      "enableFilter": true,
-      "enableSort": true,
-      "horizontalAlignment": "LEFT",
-      "id": "gender",
-      "index": 0,
-      "isCellEditable": false,
-      "isCellVisible": true,
-      "isDerived": false,
-      "isDisabled": false,
-      "isDiscardVisible": true,
-      "isEditable": false,
-      "isSaveVisible": true,
-      "isVisible": true,
-      "label": "gender",
-      "notation": "standard",
-      "originalId": "gender",
       "sticky": "",
       "textSize": "0.875rem",
       "thousandSeparator": true,
@@ -238,7 +238,7 @@
   },
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 28,
+  "rightColumn": 31,
   "searchKey": "",
   "tableData": "{{FetchUsers.data}}",
   "textSize": "0.875rem",

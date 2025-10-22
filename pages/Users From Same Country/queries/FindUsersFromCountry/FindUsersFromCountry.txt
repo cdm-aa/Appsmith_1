@@ -1,3 +1,6 @@
-SELECT id,name,email FROM public."users" 
+SELECT id,name,email, country FROM public."users" 
+/*
 WHERE country = '{{FindCountry.data[0].country}}'
+*/
+WHERE country = '{{this.params.country}}'  /* This is runtime query argument*/
 LIMIT 10;
