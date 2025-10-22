@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT id,name,email, country FROM public.\"users\" \n/*\nWHERE country = '{{FindCountry.data[0].country}}'\n*/\nWHERE country = '{{this.params.country}}'  /* This is runtime query argument*/\nLIMIT 10;",
+      "body": "SELECT id,name,email, country FROM public.\"users\" \n/*\nWHERE country = '{{FindCountry.data[0].country}}'\n*/\nWHERE country = '{{this.params.country}}'  /* This is runtime query argument to pick from Find Country*/\nLIMIT 10;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
