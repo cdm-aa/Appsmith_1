@@ -45,7 +45,7 @@
   "shouldTruncate": false,
   "text": "Selected User is from {{FindCountry.data[0].country}}",
   "textAlign": "LEFT",
-  "textColor": "#231F20",
+  "textColor": "#22c55e",
   "topRow": 2,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
