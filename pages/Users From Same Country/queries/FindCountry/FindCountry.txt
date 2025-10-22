@@ -1,0 +1,2 @@
+SELECT country FROM public."users"
+WHERE id = {{Fetch_Users_Table.selectedRow.id}};
