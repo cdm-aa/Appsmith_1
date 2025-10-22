@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "68f8b45c76976230880d8a60_1485d413-b81e-4e44-96bd-1aee862ce967",
+  "id": "Users From Same Country_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Users From Same Country",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

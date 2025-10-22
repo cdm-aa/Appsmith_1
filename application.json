@@ -18,8 +18,12 @@
   "icon": "bar-graph",
   "pages": [
     {
-      "id": "Page1",
+      "id": "Home",
       "isDefault": true
+    },
+    {
+      "id": "Users From Same Country",
+      "isDefault": false
     }
   ],
   "unpublishedApplicationDetail": {
